@@ -1,0 +1,73 @@
+*{
+
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+}
+
+:root{
+    --background-default:#F5F4F0;
+    --border-primary: #D9D9D9;
+
+    --text-primary:#1B1B1B;
+    --text-secondary: #333333;
+    --text-tertiary: #696969;
+    --text-headline: #E1624F;
+
+    --accent-blue: #0C51A7;
+    --accent-orange:#E95E10;
+    --accent-pink:#E5245E;
+    --accent-purple:#591B98;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--background-default);
+    background-size: cover;
+    
+}
+main{
+    display: flex;
+    flex-direction: column;
+    padding: 24px auto 24px;
+
+    width: 950px;
+}
+img{
+    width: 950px;
+    height: 400px;
+
+
+    border-radius: 28px;
+}
+.info{
+    font-style: italic;
+    text-align: center;
+    font-size: 14px;
+}
+h1{
+    font-size: 36px;
+    font-weight: bold;
+
+}
+h2{
+    font-size: 30px;
+
+}
+
+h3{
+    font-size: 28px;
+
+}
+
+p{
+    font-size: 16px;
+
+}
+
+footer{
+    margin-top: 44px;
+    width: 950px;
+}
